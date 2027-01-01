@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="Narrador de texto local VOX Local">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>VOX Local</title>
+</head>
+<body>
+  <main class="app">
+    <header><div class="logo">VOX<span>.</span></div><p>Tu narrador personal</p></header>
+    <section class="panel">
+      <label for="script">Texto para narrar</label>
+      <textarea id="script" placeholder="Escribe o pega aquí tu texto..."></textarea>
+      <div class="meta"><span id="count">0 palabras</span><span id="state">Preparado</span></div>
+      <div class="controls">
+        <label>Voz<select id="voice"><option value="ef_dora">Dora · Español</option><option value="em_alex">Alex · Inglés</option><option value="ef_santa">Santa · Español</option></select></label>
+        <label>Velocidad<select id="speed"><option value="0.9">Lenta</option><option value="1" selected>Normal</option><option value="1.1">Ágil</option></select></label>
+      </div>
+      <button id="generate">Generar narración</button>
+      <button id="save" class="secondary" disabled>Exportar MP3</button>
+      <audio id="player" controls></audio>
+      <p class="note">La primera carga necesita internet para descargar el motor de voz. El procesamiento se realiza en tu dispositivo; el rendimiento depende de tu teléfono.</p>
+    </section>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
